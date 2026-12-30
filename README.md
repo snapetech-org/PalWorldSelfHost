@@ -1,5 +1,16 @@
 # PalWorldSelfHost
 
+<p align="center">
+  <a href="https://github.com/snapetech-org/PalWorldSelfHost/actions/workflows/release.yml"><img src="https://github.com/snapetech-org/PalWorldSelfHost/actions/workflows/release.yml/badge.svg" alt="Release archive status"></a>
+  <a href="https://github.com/snapetech-org/PalWorldSelfHost/releases/latest"><img src="https://img.shields.io/github/v/release/snapetech-org/PalWorldSelfHost?sort=date&amp;label=version&amp;color=007ec6" alt="Latest release"></a>
+  <a href="https://github.com/snapetech-org/PalWorldSelfHost/releases/latest"><img src="https://img.shields.io/badge/Linux-tar.gz-32699b?logo=linux&amp;logoColor=white" alt="Linux tar.gz"></a>
+  <br>
+  <a href="packaging/build-deb.sh"><img src="https://img.shields.io/badge/Debian-build-A80030?logo=debian&amp;logoColor=white" alt="Debian build"></a>
+  <a href="#choose-one-deployment"><img src="https://img.shields.io/badge/server-deployment-4269a5" alt="server deployment"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-de5a32" alt="license MIT"></a>
+  <a href="https://github.com/snapetech-org/PalWorldSelfHost/issues"><img src="https://img.shields.io/badge/support-issues-5865F2?logo=github&amp;logoColor=white" alt="support issues"></a>
+</p>
+
 Production-oriented Palworld dedicated-server hosting for Linux. It installs
 the official SteamCMD server, manages it with systemd, performs graceful nightly
 maintenance, creates verified local and rclone backups, and includes private
